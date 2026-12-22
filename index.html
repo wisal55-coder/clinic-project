@@ -1,0 +1,1203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MediCare Clinic - Professional healthcare services, experienced doctors and appointment enquiries.">
+<title>MediCare Clinic | Your Health Matters</title>
+
+<style>
+:root {
+  --navy: #102542;
+  --navy-light: #193b62;
+  --blue: #2878c7;
+  --light-blue: #eaf3fc;
+  --white: #ffffff;
+  --text: #26364a;
+  --muted: #68788c;
+  --border: #e2e9f0;
+  --green: #159b78;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: #f8fafc;
+  line-height: 1.6;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-weight: 700;
+  border: 0;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: var(--navy-light);
+  transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(120deg, #102542, #1c4774);
+  color: white;
+  padding: 95px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-label {
+  color: #a9d8ff;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(37px, 5vw, 58px);
+  line-height: 1.13;
+  margin: 18px 0;
+}
+
+.hero p {
+  color: #d8e5f2;
+  max-width: 570px;
+  margin-bottom: 28px;
+}
+
+.hero .btn {
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.hero-card {
+  background: white;
+  color: var(--navy);
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px #0003;
+}
+
+.hero-icon {
+  font-size: 65px;
+  margin-bottom: 12px;
+}
+
+.hero-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.hero-card p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.hero-card ul {
+  list-style: none;
+}
+
+.hero-card li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 42px;
+}
+
+.section-heading span {
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  padding: 27px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: .2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #10254212;
+}
+
+.service-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* DOCTORS */
+
+.doctors {
+  background: var(--light-blue);
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.doctor-card {
+  background: white;
+  text-align: center;
+  border-radius: 13px;
+  padding: 30px 20px;
+  border: 1px solid var(--border);
+}
+
+.doctor-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  margin: 0 auto 15px;
+}
+
+.doctor-card h3 {
+  color: var(--navy);
+}
+
+.doctor-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-box {
+  background: var(--navy);
+  color: white;
+  padding: 45px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.about-box .big-icon {
+  font-size: 75px;
+}
+
+.about-box h3 {
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.about-text h2 {
+  color: var(--navy);
+  font-size: 33px;
+  margin: 10px 0;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+/* APPOINTMENT */
+
+.appointment {
+  background: var(--light-blue);
+}
+
+.appointment-form {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px #1025420d;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 17px;
+}
+
+.field label {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 12px;
+  outline: none;
+  background: white;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--blue);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.form-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.contact-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.contact-card h3 {
+  color: var(--navy);
+  margin: 8px 0;
+}
+
+.contact-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #cbd8e5;
+  margin-top: 7px;
+}
+
+/* CHATBOT */
+
+.chat-launcher {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 500;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--blue);
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: 0 6px 25px #10254255;
+}
+
+.chat-window {
+  position: fixed;
+  right: 24px;
+  bottom: 103px;
+  width: 365px;
+  max-width: calc(100vw - 30px);
+  height: 510px;
+  max-height: calc(100vh - 130px);
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 12px 45px #10254235;
+  z-index: 500;
+  display: none;
+  flex-direction: column;
+  border: 1px solid var(--border);
+}
+
+.chat-window.open {
+  display: flex;
+}
+
+.chat-header {
+  background: var(--navy);
+  color: white;
+  padding: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header h3 {
+  font-size: 17px;
+}
+
+.chat-header p {
+  color: #c7d8ea;
+  font-size: 12px;
+}
+
+.chat-close {
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 17px;
+  overflow-y: auto;
+  background: #f5f8fc;
+}
+
+.message {
+  padding: 11px 13px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  max-width: 88%;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.bot-message {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 3px;
+}
+
+.user-message {
+  background: var(--blue);
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 3px;
+}
+
+.chat-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 15px;
+  background: white;
+  border-top: 1px solid var(--border);
+  max-height: 175px;
+  overflow-y: auto;
+}
+
+.chat-option {
+  text-align: left;
+  background: white;
+  color: var(--navy);
+  border: 1px solid #cbd8e5;
+  padding: 9px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.chat-option:hover {
+  background: var(--light-blue);
+  border-color: var(--blue);
+}
+
+.chat-disclaimer {
+  padding: 7px 12px;
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+  background: white;
+}
+
+@media(max-width: 800px) {
+  .hero-content,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+@media(max-width: 540px) {
+  .services-grid,
+  .doctors-grid,
+  .contact-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+
+  .hero-card {
+    padding: 24px;
+  }
+
+  .appointment-form {
+    padding: 22px;
+  }
+
+  .chat-window {
+    right: 10px;
+    bottom: 92px;
+    width: calc(100vw - 20px);
+  }
+
+  .chat-launcher {
+    right: 15px;
+    bottom: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home">MediCare<span>+</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#appointment">Appointment</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+
+    <div>
+      <span class="hero-label">Welcome to MediCare Clinic</span>
+      <h1>Your Health.<br>Our Priority.</h1>
+      <p>
+        Quality healthcare starts with compassionate care.
+        Explore our clinic services, meet our doctors and send an appointment enquiry.
+      </p>
+      <a href="#appointment" class="btn">Request an Appointment</a>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-icon">🏥</div>
+      <h3>Healthcare With Care</h3>
+      <p>Our demonstration clinic provides information about services and appointment enquiries.</p>
+      <ul>
+        <li>✓ General consultation information</li>
+        <li>✓ Experienced medical professionals</li>
+        <li>✓ Patient-focused service</li>
+        <li>✓ Convenient appointment enquiries</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-heading">
+      <span>What We Offer</span>
+      <h2>Our Healthcare Services</h2>
+      <p>Explore the sample departments and services offered by our demonstration clinic.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🩺</div>
+        <h3>General Medicine</h3>
+        <p>General consultations and routine healthcare information.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">❤️</div>
+        <h3>Cardiology</h3>
+        <p>Information about heart health consultations and services.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🦷</div>
+        <h3>Dental Care</h3>
+        <p>General dental care information and appointment enquiries.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <h3>Pediatrics</h3>
+        <p>Information about healthcare services for children.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <h3>Laboratory</h3>
+        <p>General information about laboratory services.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👁️</div>
+        <h3>Eye Care</h3>
+        <p>Information about eye examinations and consultations.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="doctors" id="doctors">
+  <div class="container">
+    <div class="section-heading">
+      <span>Our Medical Team</span>
+      <h2>Meet Our Doctors</h2>
+      <p>These are fictional doctor profiles for the website demonstration.</p>
+    </div>
+
+    <div class="doctors-grid">
+
+      <div class="doctor-card">
+        <div class="doctor-avatar">👨‍⚕️</div>
+        <h3>Dr. James Wilson</h3>
+        <p>General Medicine</p>
+        <p>Consultation information available through MediBot.</p>
+      </div>
+
+      <div class="doctor-card">
+        <div class="doctor-avatar">👩‍⚕️</div>
+        <h3>Dr. Sarah Miller</h3>
+        <p>Cardiology</p>
+        <p>Consultation information available through MediBot.</p>
+      </div>
+
+      <div class="doctor-card">
+        <div class="doctor-avatar">👨‍⚕️</div>
+        <h3>Dr. Daniel Smith</h3>
+        <p>Pediatrics</p>
+        <p>Consultation information available through MediBot.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-box">
+      <div class="big-icon">⚕️</div>
+      <h3>MediCare Clinic</h3>
+      <p>Your Health Matters</p>
+    </div>
+
+    <div class="about-text">
+      <span class="hero-label">About Our Clinic</span>
+      <h2>Care That Puts People First</h2>
+      <p>
+        MediCare Clinic is a fictional healthcare brand created to demonstrate
+        a professional clinic website and an interactive customer support chatbot.
+      </p>
+      <p>
+        Visitors can explore sample services, doctor profiles, opening hours
+        and appointment enquiry options.
+      </p>
+      <a href="#appointment" class="btn">Send an Enquiry</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="appointment" id="appointment">
+  <div class="container">
+    <div class="section-heading">
+      <span>Get In Touch</span>
+      <h2>Appointment Enquiry</h2>
+      <p>Try this sample form to see the appointment enquiry experience.</p>
+    </div>
+
+    <form class="appointment-form" id="appointmentForm">
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="patientName">Name</label>
+          <input id="patientName" type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="field">
+          <label for="patientPhone">Contact number</label>
+          <input id="patientPhone" type="tel" placeholder="Enter a contact number" required>
+        </div>
+
+        <div class="field">
+          <label for="department">Department</label>
+          <select id="department" required>
+            <option value="">Select department</option>
+            <option>General Medicine</option>
+            <option>Cardiology</option>
+            <option>Dental Care</option>
+            <option>Pediatrics</option>
+            <option>Laboratory</option>
+            <option>Eye Care</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="appointmentDate">Preferred date</label>
+          <input id="appointmentDate" type="date" required>
+        </div>
+      </div>
+
+      <p class="form-note">
+        Demonstration only. Do not enter real personal or medical information.
+        This form does not transmit or save submissions.
+      </p>
+
+      <button type="submit" class="btn">Submit Demo Enquiry</button>
+      <p id="formMessage" role="status" aria-live="polite" style="margin-top:15px;color:#159b78;"></p>
+
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <span>Contact Information</span>
+      <h2>Visit or Contact Us</h2>
+      <p>Sample contact details for this fictional clinic.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <div class="service-icon">📍</div>
+        <h3>Our Location</h3>
+        <p>123 Healthcare Avenue<br>City Center, Your City</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="service-icon">🕒</div>
+        <h3>Opening Hours</h3>
+        <p>Monday - Saturday<br>9:00 AM - 6:00 PM</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="service-icon">☎️</div>
+        <h3>Contact</h3>
+        <p>+1 234 567 8900<br>info@example.com</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>MediCare Clinic</strong>
+    <p>Your Health Matters. Quality Care Starts Here.</p>
+    <p>Portfolio demonstration website. Clinic information and doctors are fictional.</p>
+    <p>© <span id="year"></span> MediCare Clinic. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- CHATBOT BUTTON -->
+
+<button class="chat-launcher" id="chatLauncher"
+        aria-label="Open MediBot chatbot"
+        aria-expanded="false">💬</button>
+
+<!-- CHATBOT WINDOW -->
+
+<div class="chat-window" id="chatWindow" role="dialog"
+     aria-label="MediBot clinic assistant">
+
+  <div class="chat-header">
+    <div>
+      <h3>🤖 MediBot Assistant</h3>
+      <p>Online | MediCare Clinic</p>
+    </div>
+    <button class="chat-close" id="chatClose" aria-label="Close chatbot">×</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages" aria-live="polite">
+  </div>
+
+  <div class="chat-options" id="chatOptions"></div>
+
+  <div class="chat-disclaimer">
+    General clinic information only. MediBot does not provide medical advice.
+  </div>
+
+</div>
+
+<script>
+
+/* BASIC WEBSITE */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("menuToggle").addEventListener("click", function() {
+  document.getElementById("navLinks").classList.toggle("show");
+});
+
+document.querySelectorAll("#navLinks a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    document.getElementById("navLinks").classList.remove("show");
+  });
+});
+
+/* APPOINTMENT DEMO FORM */
+
+const appointmentDate = document.getElementById("appointmentDate");
+
+const today = new Date();
+const localToday = new Date(
+  today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+appointmentDate.min = localToday;
+
+document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  document.getElementById("formMessage").textContent =
+    "Demo successful! No appointment was actually submitted or saved.";
+
+  this.reset();
+});
+
+/* CHATBOT */
+
+const chatWindow = document.getElementById("chatWindow");
+const chatLauncher = document.getElementById("chatLauncher");
+const chatMessages = document.getElementById("chatMessages");
+const chatOptions = document.getElementById("chatOptions");
+
+let currentStep = "menu";
+let appointmentData = {};
+
+function addMessage(message, sender) {
+  const div = document.createElement("div");
+
+  div.className = sender === "user"
+    ? "message user-message"
+    : "message bot-message";
+
+  div.textContent = message;
+
+  chatMessages.appendChild(div);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+function showOptions(options) {
+  chatOptions.replaceChildren();
+
+  options.forEach(function(option) {
+    const button = document.createElement("button");
+
+    button.className = "chat-option";
+    button.textContent = option.label;
+
+    button.addEventListener("click", function() {
+      addMessage(option.label, "user");
+      option.action();
+    });
+
+    chatOptions.appendChild(button);
+  });
+}
+
+function showMenu() {
+  currentStep = "menu";
+
+  addMessage(
+    "How can I help you today? Please choose one of the options below.",
+    "bot"
+  );
+
+  showOptions([
+    {
+      label: "📅 Appointment information",
+      action: showAppointment
+    },
+    {
+      label: "👨‍⚕️ Our doctors",
+      action: showDoctors
+    },
+    {
+      label: "🏥 Our services",
+      action: showServices
+    },
+    {
+      label: "🕒 Opening hours",
+      action: showHours
+    },
+    {
+      label: "📍 Clinic location",
+      action: showLocation
+    },
+    {
+      label: "☎️ Contact information",
+      action: showContact
+    },
+    {
+      label: "❓ Medical assistance information",
+      action: showMedicalDisclaimer
+    }
+  ]);
+}
+
+function showAppointment() {
+  currentStep = "appointment";
+
+  addMessage(
+    "You can explore our appointment enquiry form on the website. " +
+    "Would you like to go to the form?",
+    "bot"
+  );
+
+  showOptions([
+    {
+      label: "Open appointment form",
+      action: function() {
+        document.getElementById("appointment").scrollIntoView({
+          behavior: "smooth"
+        });
+
+        addMessage(
+          "The appointment form is a demonstration only. It does not send or save requests.",
+          "bot"
+        );
+
+        showBack();
+      }
+    },
+    {
+      label: "Back to main menu",
+      action: showMenu
+    }
+  ]);
+}
+
+function showDoctors() {
+  addMessage(
+    "Our sample medical team:\n\n" +
+    "Dr. James Wilson - General Medicine\n" +
+    "Dr. Sarah Miller - Cardiology\n" +
+    "Dr. Daniel Smith - Pediatrics\n\n" +
+    "These profiles are fictional demonstrations.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showServices() {
+  addMessage(
+    "Our sample departments include:\n\n" +
+    "• General Medicine\n" +
+    "• Cardiology\n" +
+    "• Dental Care\n" +
+    "• Pediatrics\n" +
+    "• Laboratory\n" +
+    "• Eye Care\n\n" +
+    "Please contact a qualified healthcare provider for clinical advice.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showHours() {
+  addMessage(
+    "Our sample clinic hours are:\n\n" +
+    "Monday to Saturday: 9:00 AM - 6:00 PM\n" +
+    "Sunday: Closed\n\n" +
+    "These are demonstration hours only.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showLocation() {
+  addMessage(
+    "Our sample address is:\n\n" +
+    "123 Healthcare Avenue\n" +
+    "City Center, Your City\n\n" +
+    "This is a fictional demonstration address.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showContact() {
+  addMessage(
+    "Sample contact information:\n\n" +
+    "Phone: +1 234 567 8900\n" +
+    "Email: info@example.com\n\n" +
+    "These are placeholder contact details.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showMedicalDisclaimer() {
+  addMessage(
+    "I can provide general information about this demonstration clinic, " +
+    "but I cannot diagnose symptoms, recommend medicines or provide treatment instructions.\n\n" +
+    "If you have a health concern, contact a qualified healthcare professional. " +
+    "For a medical emergency, contact local emergency services immediately.",
+    "bot"
+  );
+
+  showBack();
+}
+
+function showBack() {
+  showOptions([
+    {
+      label: "Main menu",
+      action: showMenu
+    }
+  ]);
+}
+
+/* OPEN AND CLOSE CHAT */
+
+function openChat() {
+  chatWindow.classList.add("open");
+  chatLauncher.setAttribute("aria-expanded", "true");
+
+  if (chatMessages.children.length === 0) {
+    addMessage(
+      "Hello! Welcome to MediCare Clinic. 👋\n\n" +
+      "I am MediBot, your virtual clinic information assistant.",
+      "bot"
+    );
+
+    showMenu();
+  }
+}
+
+function closeChat() {
+  chatWindow.classList.remove("open");
+  chatLauncher.setAttribute("aria-expanded", "false");
+}
+
+chatLauncher.addEventListener("click", function() {
+  if (chatWindow.classList.contains("open")) {
+    closeChat();
+  } else {
+    openChat();
+  }
+});
+
+document.getElementById("chatClose").addEventListener("click", closeChat);
+
+</script>
+
+</body>
+</html>
